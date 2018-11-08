@@ -1,0 +1,1 @@
+Main purpose its to implement custom extenders to catch when the bundle its resolved and base on specific condition programatically create the bundle. TODO - specify conditions, study extender and whiteboard pattern
