@@ -1,1 +1,2 @@
-Main purpose its to implement custom extenders to catch when the bundle its resolved and base on specific condition programatically create the bundle. TODO - specify conditions, study extender and whiteboard pattern
+Main purpose its to implement custom extenders to catch when the bundle its resolved and started and base on specific condition programatically create the bundle.
+The first condition will be that bundle or jar file has to define attrbiutes (Fxee-Module) which represents boolean value if current bundle is created for FXEE platform and then attribute (Module-Configuration) which specified the location of the module config class where is defined all stuff which play the important roles for all functions of the module components.
