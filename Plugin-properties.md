@@ -1,0 +1,1 @@
+Each plugin load own file plugin.proprties file if exist. Then will automatically injected before the application context will be refreshed. In plugin context can be used annotation @Value which be just load propoorties of currunt plugin. For i18n is used plugin module solution where the property values will be given by i18nBean.
